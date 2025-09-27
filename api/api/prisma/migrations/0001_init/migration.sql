@@ -1,0 +1,5 @@
+CREATE TABLE "Book" (
+  "id" SERIAL PRIMARY KEY,
+  "title" TEXT NOT NULL,
+  "createdAt" TIMESTAMP NOT NULL DEFAULT NOW()
+);

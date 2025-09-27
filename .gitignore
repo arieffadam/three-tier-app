@@ -1,0 +1,24 @@
+# Node / build
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+frontend/app/dist/
+frontend/app/.vite/
+api/.env
+
+# Docker
+*.log
+.env
+env/*.env
+*.local
+docker-data/
+# named volumes are external; not stored here
+# pgdata is a Docker volume, not a folder
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+docker-compose.yml.bak
